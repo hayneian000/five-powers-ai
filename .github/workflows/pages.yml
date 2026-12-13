@@ -28,7 +28,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Build with the Pages base path
-        run: npx tsc --noEmit && npx vite build --base=/axis-allies-ai/
+        run: npx tsc --noEmit && npx vite build --base=/five-powers-ai/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

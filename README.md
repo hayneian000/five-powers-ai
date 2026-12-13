@@ -1,14 +1,17 @@
-# AI Axis & Allies
+# AI Five Powers: 1942
 
-[![CI](https://github.com/hayneian000/axis-allies-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/hayneian000/axis-allies-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/hayneian000/five-powers-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/hayneian000/five-powers-ai/actions/workflows/ci.yml)
 
-Hot-seat **and** AI-driven Axis & Allies-style strategy, played in the
-browser with no backend. Game state lives in the browser, with JSON
+Free browser grand strategy **inspired by Axis & Allies**: hot-seat
+**and** AI-driven, played with no backend. Looking for an Axis and
+Allies AI game you can play against LLM commanders that negotiate?
+This is an unofficial fan project in that spirit - five powers, spring
+1942, every seat for itself. Game state lives in the browser, with JSON
 export/import. Human players share the keyboard in hot-seat mode, or AI
 seats can be filled by LLM agents that play through the same action API,
 using your own provider API key (BYOK).
 
-**[Play the live demo](https://hayneian000.github.io/axis-allies-ai/)** in
+**[Play AI Five Powers: 1942](https://hayneian000.github.io/five-powers-ai/)** in
 your browser - no install needed.
 
 Two maps ship with the game, selectable on the setup screen:
@@ -20,7 +23,8 @@ Two maps ship with the game, selectable on the setup screen:
   seats, one per power: Germany, USSR, Japan, UK, and US.
 
 > **Unofficial fan project.** This is an unofficial, non-commercial fan
-> project. It is not affiliated with or endorsed by Hasbro or Avalon Hill.
+> project inspired by Axis & Allies. It is not affiliated with or
+> endorsed by Hasbro, Avalon Hill, or the TripleA project.
 > Axis & Allies is a trademark of Hasbro, Inc. The 1942 board data and
 > artwork are derived from the TripleA project's `world_war_ii_v5_1942`
 > map package - see [`NOTICE`](NOTICE) for attribution and licensing
@@ -36,8 +40,8 @@ Prerequisites: [Node.js](https://nodejs.org/) 18+ (20 LTS recommended), npm 9+,
 a modern browser.
 
 ```bash
-git clone https://github.com/hayneian000/axis-allies-ai.git
-cd axis-allies-ai
+git clone https://github.com/hayneian000/five-powers-ai.git
+cd five-powers-ai
 npm install
 npm run dev      # open the printed URL (usually http://localhost:5173)
 ```
@@ -242,6 +246,7 @@ The original code in this repository is released under the MIT License -
 see [`LICENSE`](LICENSE). Third-party-derived assets (the 1942 board
 artwork and data) are not covered by that license; see [`NOTICE`](NOTICE).
 
-This is an unofficial, non-commercial fan project. It is not affiliated
-with or endorsed by Hasbro or Avalon Hill. Axis & Allies is a trademark
-of Hasbro, Inc.
+AI Five Powers: 1942 is an unofficial, non-commercial fan project
+inspired by Axis & Allies. It is not affiliated with or endorsed by
+Hasbro, Avalon Hill, or the TripleA project. Axis & Allies is a
+trademark of Hasbro, Inc.

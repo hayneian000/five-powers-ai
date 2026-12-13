@@ -542,7 +542,7 @@ function boot(): void {
     const blob = new Blob([serialize(S)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `aaa-save-round${S.round}.json`;
+    a.download = `five-powers-save-round${S.round}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
   });

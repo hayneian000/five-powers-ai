@@ -1,4 +1,4 @@
-/* AI Axis & Allies — UI theme.
+/* AI Five Powers: 1942 — UI theme.
    Design tokens first, components after. Game-logic constraints honored:
    element ids, button labels, .terr/.step/.p/.tab classes and territory
    fill *attributes* are all preserved for the test suite. */
@@ -447,6 +447,21 @@ input::placeholder { color: var(--faint); }
   font-family: 'Courier New', monospace;
 }
 #setup .hint strong { color: #2a2018; }
+#setup .unofficial-line {
+  margin: 2px 0 0;
+  color: #7a6748;
+  font-size: clamp(10px, 1.4vmin, 11.5px);
+  font-family: 'Courier New', monospace;
+  text-align: center;
+}
+#setup .disclaimer {
+  margin: 10px 0 0;
+  color: #7a6748;
+  font-size: clamp(10px, 1.4vmin, 11.5px);
+  font-family: 'Courier New', monospace;
+  line-height: 1.45;
+  text-align: center;
+}
 
 /* Alternative actions below the wax seal */
 .setup-alt-actions {

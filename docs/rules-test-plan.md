@@ -1,4 +1,4 @@
-# Comprehensive Rules Test Plan - Axis & Allies AI
+# Comprehensive Rules Test Plan - AI Five Powers: 1942
 
 **Source:** Axis & Allies 1942 Second Edition Rulebook + FAQ/Errata  
 **Scope:** Project-adapted rules (land/air only, FFA, US map)  

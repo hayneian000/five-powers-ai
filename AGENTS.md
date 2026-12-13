@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Operating conventions for contributors and AI agents working in this repo
-(`axis-allies-ai`: an Axis & Allies-style strategy game with a headless
+(`five-powers-ai`, AI Five Powers: 1942: an Axis & Allies-style strategy game inspired by Axis & Allies with a headless
 TypeScript rules engine, SVG UI, and LLM-agent players).
 
 ## Repo conventions

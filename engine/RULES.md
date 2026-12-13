@@ -1,4 +1,4 @@
-# Canonical Rules — Axis & Allies AI
+# Canonical Rules — AI Five Powers: 1942
 
 ## Canonical Sources
 
