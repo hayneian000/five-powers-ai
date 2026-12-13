@@ -1,4 +1,4 @@
-# Contributing to axis-allies-ai
+# Contributing to five-powers-ai (AI Five Powers: 1942)
 
 Thanks for your interest. Small, focused pull requests are the easiest to
 review and merge.

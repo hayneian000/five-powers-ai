@@ -285,6 +285,10 @@ export const AI_LINES: string[] = [
   'A resumed AI seat starts with a fresh conversation and sees the full current board, so it may not remember its earlier plans.',
 ];
 
+export const ABOUT_LINES: string[] = [
+  'AI Five Powers: 1942 is an unofficial, non-commercial fan project inspired by Axis & Allies. It is not affiliated with or endorsed by Hasbro, Avalon Hill, or the TripleA project. Axis & Allies is a trademark of Hasbro, Inc. The 1942 map assets are derived from TripleA under GPLv3 - see the NOTICE file in the source repo.',
+];
+
 export const SAVE_LINES: string[] = [
   'Save (top right) downloads the current game as a JSON file. Load it again from the setup screen. Saves remember the AI seat setup, so an AI game resumes as an AI game.',
   'The game also autosaves in this browser as you play. If you close the tab, use Resume last game on the setup screen to pick it back up.',
@@ -344,6 +348,8 @@ export function buildHelpHtml(input: HelpContentInput): string {
   );
   parts.push('<h3>AI games</h3>');
   for (const l of AI_LINES) parts.push(`<p>${esc(l)}</p>`);
+  parts.push('<h3>About</h3>');
+  for (const l of ABOUT_LINES) parts.push(`<p>${esc(l)}</p>`);
   parts.push('<h3>Saves</h3>');
   for (const l of SAVE_LINES) parts.push(`<p>${esc(l)}</p>`);
   parts.push('</div>');

@@ -1,4 +1,4 @@
-# Style & Branding Guide — Axis & Allies, not Risk
+# Style & Branding Guide — AI Five Powers: 1942 (Axis & Allies-style, not Risk)
 
 ## The one-line direction
 

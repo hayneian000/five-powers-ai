@@ -1,14 +1,14 @@
 {
-  "name": "axis-allies-ai",
+  "name": "five-powers-ai",
   "version": "1.1.0",
-  "description": "Browser-based Axis & Allies-style strategy game with LLM AI players (BYOK). Two maps: America FFA and the 1942 world board.",
+  "description": "AI Five Powers: 1942 - free browser strategy game inspired by Axis & Allies, with LLM AI players (BYOK). Two maps: America FFA and the 1942 world board. Unofficial fan project.",
   "license": "MIT",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hayneian000/axis-allies-ai.git"
+    "url": "https://github.com/hayneian000/five-powers-ai.git"
   },
-  "homepage": "https://github.com/hayneian000/axis-allies-ai",
+  "homepage": "https://hayneian000.github.io/five-powers-ai/",
   "engines": {
     "node": ">=18"
   },
